@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Stoics Lounge &amp; Kitchen — Cocktail Lounge in El Paso</title>
+<meta name="description" content="Stoics Lounge & Kitchen, a roaring-twenties cocktail lounge on the Westside of El Paso. Craft cocktails, a Franklin Mountain patio, live jazz, and kitchen fare. 255 Shadow Mountain Dr.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0c0e0d; --panel:#11201a; --panel-2:#16271f; --gold:#c9a24b; --gold-lt:#e3c877; --gold-d:#a5822f;
+    --cream:#efe7d4; --muted:#a9a996; --line:rgba(201,162,75,.26);
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%; overflow-x:hidden; scroll-behavior:smooth;}
+  body{margin:0; background:var(--ink); color:var(--cream); font-family:"Source Sans 3",-apple-system,system-ui,sans-serif; font-size:17px; line-height:1.65; width:100%; max-width:100%; overflow-x:hidden; overflow-wrap:break-word;}
+  h1,h2,h3,p,li,.eyebrow{overflow-wrap:break-word;}
+  .cinzel{font-family:"Cinzel",Georgia,serif;}
+  a{color:var(--gold-lt);}
+  .wrap{max-width:1020px; margin:0 auto; padding:0 26px;}
+  .eyebrow{font-size:12px; letter-spacing:5px; text-transform:uppercase; color:var(--gold); font-weight:600; margin:0 0 14px;}
+  .btn{display:inline-block; font-family:"Cinzel",serif; font-weight:600; letter-spacing:1.5px; text-transform:uppercase; padding:14px 30px; text-decoration:none; font-size:13.5px; transition:background .2s, color .2s;}
+  .btn.primary{background:var(--gold); color:#17130a;}
+  .btn.primary:hover{background:var(--gold-lt);}
+  .btn.ghost{background:transparent; color:var(--cream); border:1px solid var(--gold-d);}
+  .btn.ghost:hover{border-color:var(--gold); color:var(--gold-lt);}
+  /* deco divider */
+  .deco{display:flex; align-items:center; justify-content:center; gap:14px; color:var(--gold); margin:0 auto;}
+  .deco::before,.deco::after{content:""; height:1px; width:60px; background:linear-gradient(90deg,transparent,var(--gold));}
+  .deco::after{background:linear-gradient(90deg,var(--gold),transparent);}
+  .deco span{font-size:12px;}
+
+  header.hero{position:relative; min-height:min(94vh,800px); display:flex; align-items:center; text-align:center;
+    background:radial-gradient(75% 55% at 50% 20%, rgba(201,162,75,.12) 0%, rgba(12,14,13,0) 60%), linear-gradient(180deg,#0e1512,#0c0e0d);
+    border-bottom:1px solid var(--line); overflow:hidden;}
+  header.hero::before{content:""; position:absolute; inset:16px; border:1px solid var(--line); pointer-events:none;}
+  .hero-inner{position:relative; z-index:2; padding:80px 0; width:100%;}
+  .subm{font-family:"Cinzel",serif; letter-spacing:6px; text-transform:uppercase; font-size:clamp(11px,3vw,14px); color:var(--muted); margin:0 0 18px;}
+  h1.title{font-family:"Cinzel",serif; font-weight:700; font-size:clamp(56px,17vw,150px); line-height:.9; margin:0; letter-spacing:6px; color:var(--gold-lt);
+    text-shadow:0 2px 30px rgba(201,162,75,.25);}
+  .hero .tag{font-size:clamp(17px,2.6vw,22px); color:var(--cream); max-width:560px; margin:28px auto 8px;}
+  .hero .sub{color:var(--muted); max-width:520px; margin:0 auto 34px;}
+  .cta-row{display:flex; flex-wrap:wrap; gap:14px; justify-content:center;}
+
+  section{padding:82px 0; border-bottom:1px solid var(--line);}
+  h2.head{font-family:"Cinzel",serif; font-weight:600; font-size:clamp(28px,5vw,44px); line-height:1.1; margin:14px 0 16px; letter-spacing:1px; color:var(--gold-lt);}
+  .center{text-align:center;}
+  .about p{color:var(--muted); font-size:18px; max-width:700px; margin:14px auto;}
+  .about .big{color:var(--cream);}
+
+  .offer{background:var(--panel);}
+  .o-grid{display:grid; grid-template-columns:1fr; gap:18px; margin-top:34px;}
+  @media(min-width:640px){.o-grid{grid-template-columns:1fr 1fr;}}
+  @media(min-width:980px){.o-grid{grid-template-columns:1fr 1fr 1fr;}}
+  .o{background:var(--panel-2); border:1px solid var(--line); padding:28px; text-align:center;}
+  .o h3{font-family:"Cinzel",serif; font-weight:600; font-size:19px; margin:0 0 8px; color:var(--gold-lt); letter-spacing:.5px;}
+  .o p{margin:0; color:var(--muted); font-size:15.5px;}
+
+  .menu-list{max-width:640px; margin:28px auto 0; border-top:1px solid var(--line);}
+  .drink{display:flex; justify-content:space-between; gap:18px; align-items:baseline; padding:20px 0; border-bottom:1px solid var(--line);}
+  .drink .d-name{font-family:"Cinzel",serif; font-size:clamp(18px,3vw,22px); color:var(--cream);}
+  .drink .d-desc{color:var(--muted); font-size:14.5px; font-style:italic; text-align:right; flex:1;}
+  @media(max-width:540px){.drink{flex-direction:column; gap:4px;} .drink .d-desc{text-align:left;}}
+
+  .visit{}
+  .v-grid{display:grid; grid-template-columns:1fr; gap:40px;}
+  @media(min-width:820px){.v-grid{grid-template-columns:1fr 1fr; gap:56px;}}
+  .hours div{display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid var(--line); color:var(--muted);}
+  .hours div b{color:var(--cream); font-weight:600;}
+  .where .big{font-family:"Cinzel",serif; font-size:24px; color:var(--gold-lt); letter-spacing:.5px;}
+  .where a.ph{font-family:"Cinzel",serif; font-size:26px; color:var(--gold-lt); text-decoration:none; display:inline-block; margin:10px 0;}
+  .where p{color:var(--muted); margin:6px 0;}
+
+  .gallery{background:var(--panel);}
+  .g-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:12px; margin-top:16px;}
+  @media(min-width:760px){.g-grid{grid-template-columns:repeat(4,1fr);}}
+  .tile{aspect-ratio:1; border:1px solid var(--line); background:linear-gradient(160deg,#1c3228,#0e0f0d); display:grid; place-items:center; color:rgba(201,162,75,.5); font-size:11px; letter-spacing:1px; text-transform:uppercase; text-align:center; padding:8px;}
+
+  footer{background:#080a09; text-align:center; padding:46px 26px; color:var(--muted); font-size:14px;}
+  footer .fn{font-family:"Cinzel",serif; color:var(--gold-lt); font-size:30px; letter-spacing:5px; display:block; margin-bottom:8px;}
+  footer a{color:var(--gold-lt);}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;} *{transition:none!important;}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-inner">
+    <p class="subm">Lounge &amp; Kitchen &middot; El Paso</p>
+    <h1 class="title">STOICS</h1>
+    <p class="tag">A cocktail lounge with roaring-twenties soul and a Franklin Mountain view.</p>
+    <p class="sub">Craft cocktails, a golden-era room, and a patio made for long El Paso nights.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="#visit">Visit us</a>
+      <a class="btn ghost" href="#offerings">The experience</a>
+    </div>
+  </div>
+</header>
+
+<section class="about center">
+  <div class="wrap">
+    <div class="deco"><span>&#10022;</span></div>
+    <p class="eyebrow" style="margin-top:22px;">The room</p>
+    <h2 class="head">Step into the golden era</h2>
+    <p class="big">Inside, the decor carries you back to the elegance of the roaring 20's. Outside, the patio opens to the Franklin Mountain and long desert sunsets.</p>
+    <p>Well-crafted drinks, a kitchen worth staying for, and a staff that makes you feel like family, Stoics is where El Paso comes to unwind, celebrate, and show out-of-town guests what a real night out looks like.</p>
+  </div>
+</section>
+
+<section class="offer" id="offerings">
+  <div class="wrap center">
+    <p class="eyebrow">What awaits</p>
+    <h2 class="head">An evening at Stoics</h2>
+    <div class="o-grid">
+      <div class="o"><h3>Craft Cocktails</h3><p>Well-made classics and originals, including the house-favorite smoked old fashioned.</p></div>
+      <div class="o"><h3>The Kitchen</h3><p>Elevated bites and plates made to pair with a good drink and better company.</p></div>
+      <div class="o"><h3>Live Jazz &amp; DJ Nights</h3><p>Saxophone sets and nostalgic DJ nights that turn the room into a party.</p></div>
+      <div class="o"><h3>Mountain Patio</h3><p>Open-air seating with a view of the Franklin Mountain, the best seat in the house.</p></div>
+      <div class="o"><h3>Date Night Ready</h3><p>A gorgeous, moody room built for dates, gatherings, and special occasions.</p></div>
+      <div class="o"><h3>Private Events</h3><p>Host your celebration in a setting your guests won't forget. Ask us about booking.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="center">
+  <div class="wrap">
+    <p class="eyebrow">From the bar</p>
+    <h2 class="head">Signature pours</h2>
+    <div class="menu-list">
+      <div class="drink"><span class="d-name cinzel">Smoked Old Fashioned</span><span class="d-desc">bourbon, demerara, bitters, oak smoke</span></div>
+      <div class="drink"><span class="d-name cinzel">The Stoic</span><span class="d-desc">a house original, spirit-forward &amp; composed</span></div>
+      <div class="drink"><span class="d-name cinzel">Franklin Sunset</span><span class="d-desc">tequila, citrus, agave, chili tincture</span></div>
+      <div class="drink"><span class="d-name cinzel">Gold Room Martini</span><span class="d-desc">gin or vodka, dry, exactly your way</span></div>
+    </div>
+    <p style="margin-top:18px; color:var(--muted); font-style:italic; font-size:15px;">A taste of the menu, ask your bartender what they're pouring tonight.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <p class="eyebrow center">Come see us</p>
+    <h2 class="head center">Hours &amp; location</h2>
+    <div class="v-grid" style="margin-top:20px;">
+      <div class="hours">
+        <div><span>Open nightly</span><b>3:00 PM &ndash; 2:00 AM</b></div>
+        <div><span>Kitchen</span><b>Till late</b></div>
+        <div><span>Live music</span><b>Select nights</b></div>
+        <div style="border:none; color:var(--muted); font-size:13px; padding-top:12px;">Hours may vary by day, call ahead to confirm.</div>
+      </div>
+      <div class="where">
+        <div class="big">Westside El Paso</div>
+        <p>255 Shadow Mountain Dr, Ste A<br>El Paso, TX 79912</p>
+        <a class="ph" href="tel:+19152316603">(915) 231-6603</a>
+        <p><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Stoics%20Lounge%20255%20Shadow%20Mountain%20Dr%20El%20Paso" target="_blank" rel="noopener" style="margin-top:8px;">Get directions</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="wrap center">
+    <p class="eyebrow">The setting</p>
+    <h2 class="head">Inside Stoics</h2>
+    <div class="g-grid">
+      <div class="tile">Interior photo here</div>
+      <div class="tile">Cocktail photo here</div>
+      <div class="tile">Patio / view here</div>
+      <div class="tile">The room here</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="fn cinzel">STOICS</span>
+    Lounge &amp; Kitchen &middot; 255 Shadow Mountain Dr, El Paso, TX 79912 &middot; (915) 231-6603
+  </div>
+</footer>
+
+</body>
+</html>
